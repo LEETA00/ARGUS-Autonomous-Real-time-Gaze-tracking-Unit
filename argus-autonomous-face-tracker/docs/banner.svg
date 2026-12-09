@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080f"/><stop offset="1" stop-color="#0b1626"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#0e2238" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <g transform="translate(250 150)" fill="none" stroke="#00e5ff" stroke-linecap="round">
+    <circle r="96" stroke-width="1" opacity="0.35"/>
+    <circle r="52" stroke-width="1.5" opacity="0.6"/>
+    <path d="M-96 0A96 96 0 0 1 -48 -83" stroke-width="5"/>
+    <path d="M48 -83A96 96 0 0 1 96 0" stroke-width="5"/>
+    <path d="M96 0A96 96 0 0 1 48 83" stroke-width="5"/>
+    <path d="M-48 83A96 96 0 0 1 -96 0" stroke-width="5"/>
+    <path d="M-120 0H-70M70 0H120M0 -120V-70M0 70V120" stroke-width="2"/>
+    <circle r="7" fill="#00e5ff" stroke="none"/>
+  </g>
+  <g fill="none" stroke="#00e5ff" stroke-width="3" opacity="0.8">
+    <path d="M30 70V30H70M1170 70V30H1130M30 230V270H70M1170 230V270H1130"/>
+  </g>
+  <text x="400" y="150" font-family="Consolas, 'Courier New', monospace" font-size="104" font-weight="700" fill="#e8f7ff" letter-spacing="14">ARGUS</text>
+  <text x="404" y="196" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#00e5ff" letter-spacing="3">AUTONOMOUS REAL-TIME GAZE-TRACKING UNIT</text>
+  <text x="404" y="232" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#6f8aa3">ESP32-CAM  +  OpenCV  +  YuNet  +  pan/tilt servos</text>
+</svg>
