@@ -1,10 +1,3 @@
-// ARGUS - ESP32 pan/tilt controller
-// Joins WiFi, listens for UDP packets "ex,ey\n" from the laptop (face error, -1..+1, 0 = centred)
-// and steers two servos so the face moves toward the centre of the camera image.
-//
-// Library needed (Arduino IDE > Library Manager): "ESP32Servo"
-// Board: ESP32 Dev Module
-
 #include <WiFi.h>
 #include <WiFiUdp.h>
 #include <ESP32Servo.h>
