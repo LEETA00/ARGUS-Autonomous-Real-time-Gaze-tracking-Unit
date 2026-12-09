@@ -1,14 +1,3 @@
-// ARGUS - ESP32-CAM video server (AI-Thinker)
-// This is the stock Espressif "CameraWebServer" example, trimmed for streaming.
-// It needs the other files from the example in the SAME folder:
-//   app_httpd.cpp, board_config.h, camera_pins.h
-// Easiest: Arduino IDE > File > Examples > ESP32 > Camera > CameraWebServer,
-// then replace the main tab with this file and edit board_config.h so ONLY this is active:
-//   #define CAMERA_MODEL_AI_THINKER
-//
-// Tools: Board "AI Thinker ESP32-CAM" | PSRAM "Enabled" | Partition "Huge APP (3MB No OTA)"
-// Flash with GPIO0 tied to GND, then remove the jumper and press RST.
-
 #include <Arduino.h>
 #include "esp_camera.h"
 #include <WiFi.h>
